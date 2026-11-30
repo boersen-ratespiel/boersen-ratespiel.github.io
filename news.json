@@ -1,6 +1,17 @@
 {
-  "updated": "2026-11-30T08:16:21Z",
+  "updated": "2026-11-30T21:28:10Z",
   "items": [
+    {
+      "headline": "Inflationsrate im November 2026 voraussichtlich +2,6 %",
+      "desc": "Die Inflationsrate in Deutschland wird im November 2026 voraussichtlich +2,6 % betragen. Gemessen wird sie als Veränderung des Verbraucherpreisindex (VPI) zum Vorjahresmonat. Wie das …",
+      "source": "Statistisches Bundesamt (Destatis)",
+      "lang": "de",
+      "category": "Preise",
+      "trend": "up",
+      "impact": 3,
+      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_417_611.html",
+      "published": "2026-11-30T13:00:00Z"
+    },
     {
       "headline": "Einzelhandelsumsatz im Oktober 2026 real um 0,5 % höher als im Vormonat",
       "desc": "Der Umsatz der Einzelhandelsunternehmen in Deutschland ist nach vorläufigen Ergebnissen des Statistischen Bundesamtes (Destatis) im Oktober 2026 gegenüber September 2026 kalender- und …",
@@ -110,17 +121,6 @@
       "impact": 3,
       "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_409_811.html",
       "published": "2026-11-25T07:00:00Z"
-    },
-    {
-      "headline": "98 % der Feuerwerk-Importe im Jahr 2025 kamen aus China",
-      "desc": "Die aus dem Ausland importierten Böller, Raketen und Co. kommen fast ausschließlich aus China. Im Jahr 2025 stammten 98 % der nach Deutschland importierten Feuerwerkskörper aus der …",
-      "source": "Statistisches Bundesamt (Destatis)",
-      "lang": "de",
-      "category": "Konjunktur",
-      "trend": "flat",
-      "impact": 2,
-      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/Zahl-der-Woche/2026/PD26_48_p002.html",
-      "published": "2026-11-24T07:00:00Z"
     },
     {
       "headline": "ECB expands acceptance of DLT-based assets as eligible Eurosystem collateral",
