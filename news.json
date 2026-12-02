@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T10:53:02Z",
+  "updated": "2026-12-02T08:59:17Z",
   "items": [
     {
       "headline": "Preise zum Nikolaus: Schokoladen im Oktober 2026 um 0,5 % günstiger als ein Jahr zuvor",
@@ -112,17 +112,6 @@
       "published": "2026-11-25T10:00:00Z"
     },
     {
-      "headline": "Auftragseingang im Bauhauptgewerbe im September 2026: -16,1 % zum Vormonat",
-      "desc": "Der reale (preisbereinigte) Auftragseingang im Bauhauptgewerbe ist im September 2026 gegenüber dem von Großaufträgen geprägten August 2026 kalender- und saisonbereinigt um 16,1 % gesunken. …",
-      "source": "Statistisches Bundesamt (Destatis)",
-      "lang": "de",
-      "category": "Konjunktur",
-      "trend": "down",
-      "impact": 2,
-      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_410_441.html",
-      "published": "2026-11-25T07:00:00Z"
-    },
-    {
       "headline": "ECB expands acceptance of DLT-based assets as eligible Eurosystem collateral",
       "desc": "",
       "source": "Europäische Zentralbank (EZB)",
@@ -132,17 +121,6 @@
       "impact": 1,
       "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261123~76b6f57b74.en.html",
       "published": "2026-11-23T10:00:00Z"
-    },
-    {
-      "headline": "Risks from AI valuations, fiscal imbalances and geoeconomic tensions weigh on financial stability outlook",
-      "desc": "",
-      "source": "Europäische Zentralbank (EZB)",
-      "lang": "en",
-      "category": "Wirtschaft",
-      "trend": "flat",
-      "impact": 1,
-      "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261118~83c5c60158.en.html",
-      "published": "2026-11-18T09:00:00Z"
     }
   ]
 }
