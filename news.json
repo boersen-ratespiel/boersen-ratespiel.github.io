@@ -1,6 +1,39 @@
 {
-  "updated": "2026-12-02T08:59:17Z",
+  "updated": "2026-12-03T11:32:35Z",
   "items": [
+    {
+      "headline": "2023: Personalausstattung in Pflegeheimen in Westdeutschland höher als in Ostdeutschland",
+      "desc": "Im Jahr 2023 waren in Deutschland insgesamt 229 250 Pflegevollkräfte in Dauer- oder Kurzzeitpflegeheimen für ältere Menschen beschäftigt. Gemessen an der Zahl der zu versorgenden …",
+      "source": "Statistisches Bundesamt (Destatis)",
+      "lang": "de",
+      "category": "Wirtschaft",
+      "trend": "up",
+      "impact": 1,
+      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_419_23.html",
+      "published": "2026-12-03T07:00:00Z"
+    },
+    {
+      "headline": "29 % der Überschuldeten hatten 2025 Schulden bei Onlinehändlern",
+      "desc": "Buy now, pay later – für einige wird das beim Onlineshopping zum Problem. Wie das Statistische Bundesamt (Destatis) mitteilt, hatten 29 % der rund 586 400 Personen, die im Jahr 2025 Hilfe …",
+      "source": "Statistisches Bundesamt (Destatis)",
+      "lang": "de",
+      "category": "Wirtschaft",
+      "trend": "flat",
+      "impact": 1,
+      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_N085_63511.html",
+      "published": "2026-12-03T07:00:00Z"
+    },
+    {
+      "headline": "ECB publishes new digital euro progress report",
+      "desc": "",
+      "source": "Europäische Zentralbank (EZB)",
+      "lang": "en",
+      "category": "Geldpolitik",
+      "trend": "flat",
+      "impact": 1,
+      "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html",
+      "published": "2026-12-02T09:00:00Z"
+    },
     {
       "headline": "Preise zum Nikolaus: Schokoladen im Oktober 2026 um 0,5 % günstiger als ein Jahr zuvor",
       "desc": "Zum Nikolaustag werden die Stiefel vielerorts mit Schokolade, Süßigkeiten, Obst und Nüssen gefüllt. Was die Preise von Schokolade und Süßwaren angeht, hat sich die Lage für Nikoläuse im …",
@@ -68,28 +101,6 @@
       "published": "2026-11-27T07:00:00Z"
     },
     {
-      "headline": "Reallöhne im 3. Quartal 2026 um 1,3 % höher als im Vorjahresquartal",
-      "desc": "Die Reallöhne der Arbeitnehmerinnen und Arbeitnehmer in Deutschland waren im 3. Quartal 2026 um 1,3 % höher als im Vorjahresquartal. Wie das Statistische Bundesamt (Destatis) weiter …",
-      "source": "Statistisches Bundesamt (Destatis)",
-      "lang": "de",
-      "category": "Wirtschaft",
-      "trend": "up",
-      "impact": 1,
-      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_411_62321.html",
-      "published": "2026-11-26T07:00:00Z"
-    },
-    {
-      "headline": "Zahlen zum Advent: Heimische Produktion von Schokolade geht zurück",
-      "desc": "Der erste Advent steht vor der Tür, da lohnt sich ein Blick auf ausgewählte Zahlen und Daten zur Advents- und Weihnachtszeit. Im Jahr 2025 wurden hierzulande 1,0 Millionen Tonnen …",
-      "source": "Statistisches Bundesamt (Destatis)",
-      "lang": "de",
-      "category": "Konjunktur",
-      "trend": "flat",
-      "impact": 2,
-      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_N084_51_42.html",
-      "published": "2026-11-26T07:00:00Z"
-    },
-    {
       "headline": "ECB and Sveriges Riksbank conclude agreement for Sweden to join T2",
       "desc": "",
       "source": "Europäische Zentralbank (EZB)",
@@ -110,17 +121,6 @@
       "impact": 2,
       "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261125~26d1ade228.en.html",
       "published": "2026-11-25T10:00:00Z"
-    },
-    {
-      "headline": "ECB expands acceptance of DLT-based assets as eligible Eurosystem collateral",
-      "desc": "",
-      "source": "Europäische Zentralbank (EZB)",
-      "lang": "en",
-      "category": "Geldpolitik",
-      "trend": "flat",
-      "impact": 1,
-      "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261123~76b6f57b74.en.html",
-      "published": "2026-11-23T10:00:00Z"
     }
   ]
 }

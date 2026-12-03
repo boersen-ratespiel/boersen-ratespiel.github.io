@@ -1,18 +1,6 @@
 {
-  "updated": "2026-12-01T10:53:03Z",
+  "updated": "2026-12-03T11:32:36Z",
   "items": [
-    {
-      "date": "2026-12-02",
-      "time": "14:30",
-      "title": "GDP by County and Personal Income by County, 2025",
-      "period": "",
-      "hint": "US-Wirtschaftsleistung (BIP)",
-      "region": "US",
-      "key": true,
-      "source": "U.S. Bureau of Economic Analysis (BEA)",
-      "lang": "en",
-      "url": "https://www.bea.gov/news/schedule"
-    },
     {
       "date": "2026-12-03",
       "time": "08:00",
@@ -72,6 +60,18 @@
       "source": "U.S. Federal Reserve Board",
       "lang": "de",
       "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+    },
+    {
+      "date": "2026-12-17",
+      "time": "",
+      "title": "Governing Council of the ECB: monetary policy meeting in Frankfurt (Day 2), followed by press conference",
+      "period": "",
+      "hint": "Zinsentscheid der Europäischen Zentralbank",
+      "region": "EU",
+      "key": true,
+      "source": "Europäische Zentralbank (EZB)",
+      "lang": "en",
+      "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
     }
   ]
 }
