@@ -1,6 +1,17 @@
 {
-  "updated": "2026-12-03T11:32:35Z",
+  "updated": "2026-12-04T07:54:08Z",
   "items": [
+    {
+      "headline": "Stromerzeugung im 3. Quartal 2026: 12,2 % mehr Strom aus erneuerbaren Energiequellen",
+      "desc": "In Deutschland wurden im 3. Quartal 2026 insgesamt 109,1 Milliarden Kilowattstunden Strom erzeugt und ins Netz eingespeist. Wie das Statistische Bundesamt (Destatis) nach vorläufigen …",
+      "source": "Statistisches Bundesamt (Destatis)",
+      "lang": "de",
+      "category": "Wirtschaft",
+      "trend": "flat",
+      "impact": 1,
+      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_421_43312.html",
+      "published": "2026-12-04T08:00:00Z"
+    },
     {
       "headline": "2023: Personalausstattung in Pflegeheimen in Westdeutschland höher als in Ostdeutschland",
       "desc": "Im Jahr 2023 waren in Deutschland insgesamt 229 250 Pflegevollkräfte in Dauer- oder Kurzzeitpflegeheimen für ältere Menschen beschäftigt. Gemessen an der Zahl der zu versorgenden …",
@@ -88,17 +99,6 @@
       "impact": 1,
       "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261127~2e53af695e.en.html",
       "published": "2026-11-27T09:00:00Z"
-    },
-    {
-      "headline": "Erwerbstätigkeit im Oktober 2026 saisonbereinigt gegenüber dem Vormonat leicht gesunken",
-      "desc": "Im Oktober 2026 waren nach Ergebnissen der Erwerbstätigenrechnung rund 45,69 Millionen Personen mit Wohnort in Deutschland (Inländerkonzept) erwerbstätig. Nach vorläufigen Berechnungen des …",
-      "source": "Statistisches Bundesamt (Destatis)",
-      "lang": "de",
-      "category": "Arbeit",
-      "trend": "down",
-      "impact": 1,
-      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_412_132.html",
-      "published": "2026-11-27T07:00:00Z"
     },
     {
       "headline": "ECB and Sveriges Riksbank conclude agreement for Sweden to join T2",

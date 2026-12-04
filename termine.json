@@ -1,18 +1,6 @@
 {
-  "updated": "2026-12-03T11:32:36Z",
+  "updated": "2026-12-04T07:54:09Z",
   "items": [
-    {
-      "date": "2026-12-03",
-      "time": "08:00",
-      "title": "Überschuldete Personen mit Schulden bei Onlinehändlern",
-      "period": "Jahr 2025",
-      "hint": "",
-      "region": "DE",
-      "key": false,
-      "source": "Statistisches Bundesamt (Destatis)",
-      "lang": "de",
-      "url": "https://www.destatis.de/DE/Presse/Wochenvorschau/_inhalt.html"
-    },
     {
       "date": "2026-12-04",
       "time": "08:00",
@@ -28,7 +16,7 @@
     {
       "date": "2026-12-04",
       "time": "08:00",
-      "title": "Umsatz im Dienstleistungsbereich",
+      "title": "Umsatz im Dienstleistungsbereich / TERMIN VERSCHOBEN: Neuer Termin wird rechtzeitig bekannt gegeben.",
       "period": "September 2026",
       "hint": "",
       "region": "DE",
