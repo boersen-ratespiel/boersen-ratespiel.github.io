@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-04T07:54:09Z",
+  "updated": "2026-12-04T16:58:28Z",
   "items": [
     {
-      "date": "2026-12-04",
+      "date": "2026-12-07",
       "time": "08:00",
-      "title": "Stromerzeugung nach Energieträgern (einschl. Stromim- und exporte)",
-      "period": "3. Quartal 2026",
+      "title": "Beschäftigte im Niedriglohnjobs sowie Verdienstabstand zwischen Gering- und Besserverdienenden",
+      "period": "April 2026",
       "hint": "",
       "region": "DE",
       "key": false,
@@ -14,10 +14,34 @@
       "url": "https://www.destatis.de/DE/Presse/Wochenvorschau/_inhalt.html"
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-07",
       "time": "08:00",
-      "title": "Umsatz im Dienstleistungsbereich / TERMIN VERSCHOBEN: Neuer Termin wird rechtzeitig bekannt gegeben.",
-      "period": "September 2026",
+      "title": "Verarbeitendes Gewerbe (Auftragseingang und Umsatz)",
+      "period": "Oktober 2026",
+      "hint": "",
+      "region": "DE",
+      "key": false,
+      "source": "Statistisches Bundesamt (Destatis)",
+      "lang": "de",
+      "url": "https://www.destatis.de/DE/Presse/Wochenvorschau/_inhalt.html"
+    },
+    {
+      "date": "2026-12-08",
+      "time": "08:00",
+      "title": "Hühnerfleisch: Erzeugung, Außenhandel, Tierbestand, Preise",
+      "period": "Januar bis September 2026",
+      "hint": "",
+      "region": "DE",
+      "key": false,
+      "source": "Statistisches Bundesamt (Destatis)",
+      "lang": "de",
+      "url": "https://www.destatis.de/DE/Presse/Wochenvorschau/_inhalt.html"
+    },
+    {
+      "date": "2026-12-08",
+      "time": "08:00",
+      "title": "Produktionsindex",
+      "period": "Oktober 2026",
       "hint": "",
       "region": "DE",
       "key": false,
@@ -39,6 +63,18 @@
     },
     {
       "date": "2026-12-09",
+      "time": "08:00",
+      "title": "Außenhandel",
+      "period": "Oktober 2026",
+      "hint": "",
+      "region": "DE",
+      "key": false,
+      "source": "Statistisches Bundesamt (Destatis)",
+      "lang": "de",
+      "url": "https://www.destatis.de/DE/Presse/Wochenvorschau/_inhalt.html"
+    },
+    {
+      "date": "2026-12-09",
       "time": "20:00",
       "title": "US-Notenbank (Fed): Zinsentscheid",
       "period": "",
@@ -48,6 +84,78 @@
       "source": "U.S. Federal Reserve Board",
       "lang": "de",
       "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+    },
+    {
+      "date": "2026-12-10",
+      "time": "08:00",
+      "title": "Ausstattung privater Haushalte mit intelligenten (smarten) Geräten und Systemen (laufende Wirtschaftsrechnungen)",
+      "period": "Jahr 2025",
+      "hint": "",
+      "region": "DE",
+      "key": false,
+      "source": "Statistisches Bundesamt (Destatis)",
+      "lang": "de",
+      "url": "https://www.destatis.de/DE/Presse/Wochenvorschau/_inhalt.html"
+    },
+    {
+      "date": "2026-12-10",
+      "time": "08:00",
+      "title": "Umsatz und Beschäftigte im zulassungspflichtigen im Handwerk (vorläufige Ergebnisse)",
+      "period": "3. Quartal 2026",
+      "hint": "",
+      "region": "DE",
+      "key": false,
+      "source": "Statistisches Bundesamt (Destatis)",
+      "lang": "de",
+      "url": "https://www.destatis.de/DE/Presse/Wochenvorschau/_inhalt.html"
+    },
+    {
+      "date": "2026-12-10",
+      "time": "08:00",
+      "title": "Verbraucherpreisindex (inklusive Harmonisierter Verbraucherpreisindex), endgültige Ergebnisse",
+      "period": "November 2026",
+      "hint": "",
+      "region": "DE",
+      "key": true,
+      "source": "Statistisches Bundesamt (Destatis)",
+      "lang": "de",
+      "url": "https://www.destatis.de/DE/Presse/Wochenvorschau/_inhalt.html"
+    },
+    {
+      "date": "2026-12-10",
+      "time": "08:00",
+      "title": "Öffentliche Bildungsausgaben (Bildungsfinanzbericht 2026)",
+      "period": "Jahr 2025",
+      "hint": "",
+      "region": "DE",
+      "key": false,
+      "source": "Statistisches Bundesamt (Destatis)",
+      "lang": "de",
+      "url": "https://www.destatis.de/DE/Presse/Wochenvorschau/_inhalt.html"
+    },
+    {
+      "date": "2026-12-11",
+      "time": "08:00",
+      "title": "Erzeugerpreise landwirtschaftlicher Produkte",
+      "period": "Oktober 2026",
+      "hint": "",
+      "region": "DE",
+      "key": false,
+      "source": "Statistisches Bundesamt (Destatis)",
+      "lang": "de",
+      "url": "https://www.destatis.de/DE/Presse/Wochenvorschau/_inhalt.html"
+    },
+    {
+      "date": "2026-12-11",
+      "time": "08:00",
+      "title": "Insolvenzen",
+      "period": "September 2026",
+      "hint": "",
+      "region": "DE",
+      "key": false,
+      "source": "Statistisches Bundesamt (Destatis)",
+      "lang": "de",
+      "url": "https://www.destatis.de/DE/Presse/Wochenvorschau/_inhalt.html"
     },
     {
       "date": "2026-12-17",
