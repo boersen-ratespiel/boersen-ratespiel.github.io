@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-07T15:15:14Z",
+  "updated": "2026-12-08T16:40:55Z",
   "items": [
+    {
+      "headline": "Erzeugung von Hühnerfleisch von Januar bis September 2026 um 3,7 % gegenüber Vorjahreszeitraum gestiegen",
+      "desc": "Die Produktion von Hühnerfleisch in Deutschland ist zuletzt gestiegen. In den Geflügelschlachtereien hierzulande wurden in den ersten drei Quartalen 2026 rund 488,7 Millionen Jungmasthühner …",
+      "source": "Statistisches Bundesamt (Destatis)",
+      "lang": "de",
+      "category": "Wirtschaft",
+      "trend": "up",
+      "impact": 2,
+      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_N086_51_61.html",
+      "published": "2026-12-08T07:00:00Z"
+    },
+    {
+      "headline": "Produktion im Oktober 2026: -2,8 % zum Vormonat",
+      "desc": "Die reale (preisbereinigte) Produktion im Produzierenden Gewerbe ist nach vorläufigen Angaben des Statistischen Bundesamtes (Destatis) im Oktober 2026 gegenüber September 2026 saison- und …",
+      "source": "Statistisches Bundesamt (Destatis)",
+      "lang": "de",
+      "category": "Konjunktur",
+      "trend": "down",
+      "impact": 2,
+      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_426_421.html",
+      "published": "2026-12-08T07:00:00Z"
+    },
     {
       "headline": "Auftragseingang im Verarbeitenden Gewerbe im Oktober 2026: -3,1 % zum Vormonat",
       "desc": "Der reale (preisbereinigte) Auftragseingang im Verarbeitenden Gewerbe ist nach vorläufigen Angaben des Statistischen Bundesamtes (Destatis) im Oktober 2026 gegenüber September 2026 saison …",
@@ -68,28 +90,6 @@
       "published": "2026-12-02T09:00:00Z"
     },
     {
-      "headline": "Preise zum Nikolaus: Schokoladen im Oktober 2026 um 0,5 % günstiger als ein Jahr zuvor",
-      "desc": "Zum Nikolaustag werden die Stiefel vielerorts mit Schokolade, Süßigkeiten, Obst und Nüssen gefüllt. Was die Preise von Schokolade und Süßwaren angeht, hat sich die Lage für Nikoläuse im …",
-      "source": "Statistisches Bundesamt (Destatis)",
-      "lang": "de",
-      "category": "Preise",
-      "trend": "flat",
-      "impact": 1,
-      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/Zahl-der-Woche/2026/PD26_49_p002.html",
-      "published": "2026-12-01T07:00:00Z"
-    },
-    {
-      "headline": "Inflationsrate im November 2026 voraussichtlich +2,6 %",
-      "desc": "Die Inflationsrate in Deutschland wird im November 2026 voraussichtlich +2,6 % betragen. Gemessen wird sie als Veränderung des Verbraucherpreisindex (VPI) zum Vorjahresmonat. Wie das …",
-      "source": "Statistisches Bundesamt (Destatis)",
-      "lang": "de",
-      "category": "Preise",
-      "trend": "up",
-      "impact": 3,
-      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_417_611.html",
-      "published": "2026-11-30T13:00:00Z"
-    },
-    {
       "headline": "ECB Consumer Expectations Survey results – October 2026",
       "desc": "",
       "source": "Europäische Zentralbank (EZB)",
@@ -99,17 +99,6 @@
       "impact": 1,
       "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261127~2e53af695e.en.html",
       "published": "2026-11-27T09:00:00Z"
-    },
-    {
-      "headline": "ECB and Sveriges Riksbank conclude agreement for Sweden to join T2",
-      "desc": "",
-      "source": "Europäische Zentralbank (EZB)",
-      "lang": "en",
-      "category": "Geldpolitik",
-      "trend": "flat",
-      "impact": 1,
-      "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261125_1~6333a90f3a.en.html",
-      "published": "2026-11-25T17:30:00Z"
     }
   ]
 }
