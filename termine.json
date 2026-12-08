@@ -1,30 +1,6 @@
 {
-  "updated": "2026-12-04T16:58:28Z",
+  "updated": "2026-12-08T04:25:07Z",
   "items": [
-    {
-      "date": "2026-12-07",
-      "time": "08:00",
-      "title": "Beschäftigte im Niedriglohnjobs sowie Verdienstabstand zwischen Gering- und Besserverdienenden",
-      "period": "April 2026",
-      "hint": "",
-      "region": "DE",
-      "key": false,
-      "source": "Statistisches Bundesamt (Destatis)",
-      "lang": "de",
-      "url": "https://www.destatis.de/DE/Presse/Wochenvorschau/_inhalt.html"
-    },
-    {
-      "date": "2026-12-07",
-      "time": "08:00",
-      "title": "Verarbeitendes Gewerbe (Auftragseingang und Umsatz)",
-      "period": "Oktober 2026",
-      "hint": "",
-      "region": "DE",
-      "key": false,
-      "source": "Statistisches Bundesamt (Destatis)",
-      "lang": "de",
-      "url": "https://www.destatis.de/DE/Presse/Wochenvorschau/_inhalt.html"
-    },
     {
       "date": "2026-12-08",
       "time": "08:00",
