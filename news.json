@@ -1,6 +1,17 @@
 {
-  "updated": "2026-12-08T16:40:55Z",
+  "updated": "2026-12-09T16:37:26Z",
   "items": [
+    {
+      "headline": "Exporte im Oktober 2026: -2,1 % zum September 2026",
+      "desc": "Im Oktober 2026 sind die deutschen Exporte gegenüber September 2026 kalender- und saisonbereinigt um 2,1 % gesunken und die Importe um 0,4 % gestiegen. Im Vergleich zum Vorjahresmonat …",
+      "source": "Statistisches Bundesamt (Destatis)",
+      "lang": "de",
+      "category": "Konjunktur",
+      "trend": "down",
+      "impact": 2,
+      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_427_51.html",
+      "published": "2026-12-09T07:00:00Z"
+    },
     {
       "headline": "Erzeugung von Hühnerfleisch von Januar bis September 2026 um 3,7 % gegenüber Vorjahreszeitraum gestiegen",
       "desc": "Die Produktion von Hühnerfleisch in Deutschland ist zuletzt gestiegen. In den Geflügelschlachtereien hierzulande wurden in den ersten drei Quartalen 2026 rund 488,7 Millionen Jungmasthühner …",
@@ -65,17 +76,6 @@
       "trend": "up",
       "impact": 1,
       "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_419_23.html",
-      "published": "2026-12-03T07:00:00Z"
-    },
-    {
-      "headline": "29 % der Überschuldeten hatten 2025 Schulden bei Onlinehändlern",
-      "desc": "Buy now, pay later – für einige wird das beim Onlineshopping zum Problem. Wie das Statistische Bundesamt (Destatis) mitteilt, hatten 29 % der rund 586 400 Personen, die im Jahr 2025 Hilfe …",
-      "source": "Statistisches Bundesamt (Destatis)",
-      "lang": "de",
-      "category": "Wirtschaft",
-      "trend": "flat",
-      "impact": 1,
-      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_N085_63511.html",
       "published": "2026-12-03T07:00:00Z"
     },
     {
