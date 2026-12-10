@@ -1,30 +1,6 @@
 {
-  "updated": "2026-12-09T02:35:49Z",
+  "updated": "2026-12-10T06:51:21Z",
   "items": [
-    {
-      "date": "2026-12-09",
-      "time": "08:00",
-      "title": "Außenhandel",
-      "period": "Oktober 2026",
-      "hint": "",
-      "region": "DE",
-      "key": false,
-      "source": "Statistisches Bundesamt (Destatis)",
-      "lang": "de",
-      "url": "https://www.destatis.de/DE/Presse/Wochenvorschau/_inhalt.html"
-    },
-    {
-      "date": "2026-12-09",
-      "time": "20:00",
-      "title": "US-Notenbank (Fed): Zinsentscheid",
-      "period": "",
-      "hint": "",
-      "region": "US",
-      "key": true,
-      "source": "U.S. Federal Reserve Board",
-      "lang": "de",
-      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
-    },
     {
       "date": "2026-12-10",
       "time": "08:00",
