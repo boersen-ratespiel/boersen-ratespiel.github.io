@@ -1,11 +1,23 @@
 {
-  "updated": "2026-12-11T00:07:28Z",
+  "updated": "2026-12-11T15:00:23Z",
   "items": [
     {
-      "date": "2026-12-11",
+      "date": "2026-12-15",
       "time": "08:00",
-      "title": "Erzeugerpreise landwirtschaftlicher Produkte",
-      "period": "Oktober 2026",
+      "title": "25 Jahre Euro-Bargeld : Entwicklung der Verbraucherpreise und Bevölkerung in der Eurozone",
+      "period": "Jahre 2002-2026",
+      "hint": "",
+      "region": "DE",
+      "key": true,
+      "source": "Statistisches Bundesamt (Destatis)",
+      "lang": "de",
+      "url": "https://www.destatis.de/DE/Presse/Wochenvorschau/_inhalt.html"
+    },
+    {
+      "date": "2026-12-15",
+      "time": "08:00",
+      "title": "Großhandelspreise",
+      "period": "November 2026",
       "hint": "",
       "region": "DE",
       "key": false,
@@ -14,10 +26,34 @@
       "url": "https://www.destatis.de/DE/Presse/Wochenvorschau/_inhalt.html"
     },
     {
-      "date": "2026-12-11",
+      "date": "2026-12-15",
       "time": "08:00",
-      "title": "Insolvenzen",
+      "title": "Umsatz im Dienstleistungsbereich",
       "period": "September 2026",
+      "hint": "",
+      "region": "DE",
+      "key": false,
+      "source": "Statistisches Bundesamt (Destatis)",
+      "lang": "de",
+      "url": "https://www.destatis.de/DE/Presse/Wochenvorschau/_inhalt.html"
+    },
+    {
+      "date": "2026-12-16",
+      "time": "08:00",
+      "title": "Verdienstunterschiede zwischen Frauen und Männern (Gender Pay Gap)",
+      "period": "Jahr 2026",
+      "hint": "",
+      "region": "DE",
+      "key": false,
+      "source": "Statistisches Bundesamt (Destatis)",
+      "lang": "de",
+      "url": "https://www.destatis.de/DE/Presse/Wochenvorschau/_inhalt.html"
+    },
+    {
+      "date": "2026-12-17",
+      "time": "08:00",
+      "title": "Verarbeitendes Gewerbe (Auftragsbestand)",
+      "period": "Oktober 2026",
       "hint": "",
       "region": "DE",
       "key": false,
@@ -36,6 +72,66 @@
       "source": "Europäische Zentralbank (EZB)",
       "lang": "en",
       "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
+    },
+    {
+      "date": "2026-12-18",
+      "time": "08:00",
+      "title": "Außenhandel (Detailergebnisse)",
+      "period": "Oktober 2026",
+      "hint": "",
+      "region": "DE",
+      "key": false,
+      "source": "Statistisches Bundesamt (Destatis)",
+      "lang": "de",
+      "url": "https://www.destatis.de/DE/Presse/Wochenvorschau/_inhalt.html"
+    },
+    {
+      "date": "2026-12-18",
+      "time": "08:00",
+      "title": "Baugenehmigungen",
+      "period": "Oktober 2026",
+      "hint": "",
+      "region": "DE",
+      "key": false,
+      "source": "Statistisches Bundesamt (Destatis)",
+      "lang": "de",
+      "url": "https://www.destatis.de/DE/Presse/Wochenvorschau/_inhalt.html"
+    },
+    {
+      "date": "2026-12-18",
+      "time": "08:00",
+      "title": "Erzeugerpreise für Dienstleistungen",
+      "period": "3. Quartal 2026",
+      "hint": "",
+      "region": "DE",
+      "key": false,
+      "source": "Statistisches Bundesamt (Destatis)",
+      "lang": "de",
+      "url": "https://www.destatis.de/DE/Presse/Wochenvorschau/_inhalt.html"
+    },
+    {
+      "date": "2026-12-18",
+      "time": "08:00",
+      "title": "Erzeugerpreise gewerblicher Produkte",
+      "period": "November 2026",
+      "hint": "",
+      "region": "DE",
+      "key": false,
+      "source": "Statistisches Bundesamt (Destatis)",
+      "lang": "de",
+      "url": "https://www.destatis.de/DE/Presse/Wochenvorschau/_inhalt.html"
+    },
+    {
+      "date": "2026-12-18",
+      "time": "08:00",
+      "title": "Umsatz im Gastgewerbe",
+      "period": "Oktober 2026",
+      "hint": "",
+      "region": "DE",
+      "key": false,
+      "source": "Statistisches Bundesamt (Destatis)",
+      "lang": "de",
+      "url": "https://www.destatis.de/DE/Presse/Wochenvorschau/_inhalt.html"
     },
     {
       "date": "2026-12-23",
