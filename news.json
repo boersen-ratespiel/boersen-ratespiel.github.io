@@ -1,6 +1,50 @@
 {
-  "updated": "2026-12-09T16:37:26Z",
+  "updated": "2026-12-11T00:07:26Z",
   "items": [
+    {
+      "headline": "Inflationsrate im November 2026 bei +2,6 %",
+      "desc": "Die Inflationsrate in Deutschland – gemessen als Veränderung des Verbraucherpreisindex (VPI) zum Vorjahresmonat – lag im November 2026 bei +2,6 %. Damit hat sich der Anstieg der …",
+      "source": "Statistisches Bundesamt (Destatis)",
+      "lang": "de",
+      "category": "Preise",
+      "trend": "up",
+      "impact": 3,
+      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_429_611.html",
+      "published": "2026-12-10T07:00:00Z"
+    },
+    {
+      "headline": "Jeder sechste Haushalt nutzt smarte Energiemanagement-Systeme",
+      "desc": "Im Jahr 2025 verfügte gut jeder sechste private Haushalt in Deutschland (17 % oder 6,5 Millionen Haushalte) über smarte Energiemanagement-Systeme wie intelligente Thermostate, Strommesser …",
+      "source": "Statistisches Bundesamt (Destatis)",
+      "lang": "de",
+      "category": "Wirtschaft",
+      "trend": "flat",
+      "impact": 1,
+      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_431_639.html",
+      "published": "2026-12-10T07:00:00Z"
+    },
+    {
+      "headline": "Umsatz im zulassungspflichtigen Handwerk im 3. Quartal 2026: -1,0 % zum Vorjahresquartal",
+      "desc": "Der reale (preisbereinigte) Umsatz im zulassungspflichtigen Handwerk in Deutschland ist im 3. Quartal 2026 gegenüber dem 3. Quartal 2025 um 1,0 % gesunken. Wie das Statistische Bundesamt …",
+      "source": "Statistisches Bundesamt (Destatis)",
+      "lang": "de",
+      "category": "Konjunktur",
+      "trend": "down",
+      "impact": 2,
+      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_432_53211.html",
+      "published": "2026-12-10T07:00:00Z"
+    },
+    {
+      "headline": "Öffentliche Bildungsausgaben im Jahr 2025 um 5 % gestiegen",
+      "desc": "Die Bildungsausgaben von Bund, Ländern und Gemeinden sind im Jahr 2025 auf rund 207 Milliarden Euro gestiegen. Wie das Statistische Bundesamt (Destatis) weiter mitteilt, waren das nominal …",
+      "source": "Statistisches Bundesamt (Destatis)",
+      "lang": "de",
+      "category": "Wirtschaft",
+      "trend": "up",
+      "impact": 1,
+      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_430_21711.html",
+      "published": "2026-12-10T07:00:00Z"
+    },
     {
       "headline": "Exporte im Oktober 2026: -2,1 % zum September 2026",
       "desc": "Im Oktober 2026 sind die deutschen Exporte gegenüber September 2026 kalender- und saisonbereinigt um 2,1 % gesunken und die Importe um 0,4 % gestiegen. Im Vergleich zum Vorjahresmonat …",
@@ -46,39 +90,6 @@
       "published": "2026-12-07T07:00:00Z"
     },
     {
-      "headline": "Anteil der Jobs mit Niedriglohn im April 2026 auf knapp 13 % gesunken",
-      "desc": "Rund 5,1 Millionen Jobs zählten im April 2026 zum Niedriglohnsektor. Wie das Statistische Bundesamt (Destatis) mitteilt, entsprach dies einem Anteil von knapp 13 % aller Jobs in Deutschland …",
-      "source": "Statistisches Bundesamt (Destatis)",
-      "lang": "de",
-      "category": "Arbeit",
-      "trend": "down",
-      "impact": 1,
-      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_425_623.html",
-      "published": "2026-12-07T07:00:00Z"
-    },
-    {
-      "headline": "Stromerzeugung im 3. Quartal 2026: 12,2 % mehr Strom aus erneuerbaren Energiequellen",
-      "desc": "In Deutschland wurden im 3. Quartal 2026 insgesamt 109,1 Milliarden Kilowattstunden Strom erzeugt und ins Netz eingespeist. Wie das Statistische Bundesamt (Destatis) nach vorläufigen …",
-      "source": "Statistisches Bundesamt (Destatis)",
-      "lang": "de",
-      "category": "Wirtschaft",
-      "trend": "flat",
-      "impact": 1,
-      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_421_43312.html",
-      "published": "2026-12-04T08:00:00Z"
-    },
-    {
-      "headline": "2023: Personalausstattung in Pflegeheimen in Westdeutschland höher als in Ostdeutschland",
-      "desc": "Im Jahr 2023 waren in Deutschland insgesamt 229 250 Pflegevollkräfte in Dauer- oder Kurzzeitpflegeheimen für ältere Menschen beschäftigt. Gemessen an der Zahl der zu versorgenden …",
-      "source": "Statistisches Bundesamt (Destatis)",
-      "lang": "de",
-      "category": "Wirtschaft",
-      "trend": "up",
-      "impact": 1,
-      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_419_23.html",
-      "published": "2026-12-03T07:00:00Z"
-    },
-    {
       "headline": "ECB publishes new digital euro progress report",
       "desc": "",
       "source": "Europäische Zentralbank (EZB)",
@@ -88,17 +99,6 @@
       "impact": 1,
       "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html",
       "published": "2026-12-02T09:00:00Z"
-    },
-    {
-      "headline": "ECB Consumer Expectations Survey results – October 2026",
-      "desc": "",
-      "source": "Europäische Zentralbank (EZB)",
-      "lang": "en",
-      "category": "Geldpolitik",
-      "trend": "flat",
-      "impact": 1,
-      "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261127~2e53af695e.en.html",
-      "published": "2026-11-27T09:00:00Z"
     }
   ]
 }
