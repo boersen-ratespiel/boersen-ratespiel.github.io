@@ -1,6 +1,50 @@
 {
-  "updated": "2026-12-14T22:34:23Z",
+  "updated": "2026-12-15T16:46:53Z",
   "items": [
+    {
+      "headline": "25 Jahre Euro-Bargeld: Einführung führte nicht zu deutlichen Preissteigerungen",
+      "desc": "Vor fast 25 Jahren wurden Euro-Münzen und Euro-Scheine als gemeinsame Währung in zwölf Mitgliedstaaten der Europäischen Union (EU) eingeführt, nachdem der Euro als Buchgeld bereits 1999 …",
+      "source": "Statistisches Bundesamt (Destatis)",
+      "lang": "de",
+      "category": "Preise",
+      "trend": "flat",
+      "impact": 1,
+      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_N087_61.html",
+      "published": "2026-12-15T07:00:00Z"
+    },
+    {
+      "headline": "30 % der Großeltern betreuen regelmäßig ihre Enkelkinder",
+      "desc": "Viele Großeltern beteiligen sich an der Betreuung ihrer Enkelkinder – und das nicht nur in den Ferien oder an Feiertagen. 30 % der Großeltern im Alter bis 74 Jahre betreuen regelmäßig ihre …",
+      "source": "Statistisches Bundesamt (Destatis)",
+      "lang": "de",
+      "category": "Wirtschaft",
+      "trend": "flat",
+      "impact": 1,
+      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/Zahl-der-Woche/2026/PD26_51_p002.html",
+      "published": "2026-12-15T07:00:00Z"
+    },
+    {
+      "headline": "Umsatz im Dienstleistungsbereich im September 2026 um 0,9% höher als im Vormonat",
+      "desc": "Der Dienstleistungssektor in Deutschland (ohne Finanz- und Versicherungsdienstleistungen) hat im September 2026 nach vorläufigen Ergebnissen des Statistischen Bundesamtes (Destatis) …",
+      "source": "Statistisches Bundesamt (Destatis)",
+      "lang": "de",
+      "category": "Konjunktur",
+      "trend": "up",
+      "impact": 2,
+      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_420_474.html",
+      "published": "2026-12-15T07:00:00Z"
+    },
+    {
+      "headline": "Großhandelspreise im November 2026: +8,0 % gegenüber November 2025",
+      "desc": "Die Verkaufspreise im Großhandel waren im November 2026 um 8,0 % höher als im November 2025. Im Oktober 2026 hatte die Veränderungsrate gegenüber dem Vorjahresmonat bei +8,8 % gelegen, im …",
+      "source": "Statistisches Bundesamt (Destatis)",
+      "lang": "de",
+      "category": "Preise",
+      "trend": "up",
+      "impact": 2,
+      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_437_61281.html",
+      "published": "2026-12-15T07:00:00Z"
+    },
     {
       "headline": "ECB selects design for new euro banknotes",
       "desc": "",
@@ -77,39 +121,6 @@
       "impact": 1,
       "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_431_639.html",
       "published": "2026-12-10T07:00:00Z"
-    },
-    {
-      "headline": "Umsatz im zulassungspflichtigen Handwerk im 3. Quartal 2026: -1,0 % zum Vorjahresquartal",
-      "desc": "Der reale (preisbereinigte) Umsatz im zulassungspflichtigen Handwerk in Deutschland ist im 3. Quartal 2026 gegenüber dem 3. Quartal 2025 um 1,0 % gesunken. Wie das Statistische Bundesamt …",
-      "source": "Statistisches Bundesamt (Destatis)",
-      "lang": "de",
-      "category": "Konjunktur",
-      "trend": "down",
-      "impact": 2,
-      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_432_53211.html",
-      "published": "2026-12-10T07:00:00Z"
-    },
-    {
-      "headline": "Öffentliche Bildungsausgaben im Jahr 2025 um 5 % gestiegen",
-      "desc": "Die Bildungsausgaben von Bund, Ländern und Gemeinden sind im Jahr 2025 auf rund 207 Milliarden Euro gestiegen. Wie das Statistische Bundesamt (Destatis) weiter mitteilt, waren das nominal …",
-      "source": "Statistisches Bundesamt (Destatis)",
-      "lang": "de",
-      "category": "Wirtschaft",
-      "trend": "up",
-      "impact": 1,
-      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_430_21711.html",
-      "published": "2026-12-10T07:00:00Z"
-    },
-    {
-      "headline": "Exporte im Oktober 2026: -2,1 % zum September 2026",
-      "desc": "Im Oktober 2026 sind die deutschen Exporte gegenüber September 2026 kalender- und saisonbereinigt um 2,1 % gesunken und die Importe um 0,4 % gestiegen. Im Vergleich zum Vorjahresmonat …",
-      "source": "Statistisches Bundesamt (Destatis)",
-      "lang": "de",
-      "category": "Konjunktur",
-      "trend": "down",
-      "impact": 2,
-      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_427_51.html",
-      "published": "2026-12-09T07:00:00Z"
     },
     {
       "headline": "ECB publishes new digital euro progress report",
