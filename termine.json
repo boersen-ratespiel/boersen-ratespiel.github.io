@@ -1,42 +1,6 @@
 {
-  "updated": "2026-12-11T15:00:23Z",
+  "updated": "2026-12-16T08:03:09Z",
   "items": [
-    {
-      "date": "2026-12-15",
-      "time": "08:00",
-      "title": "25 Jahre Euro-Bargeld : Entwicklung der Verbraucherpreise und Bevölkerung in der Eurozone",
-      "period": "Jahre 2002-2026",
-      "hint": "",
-      "region": "DE",
-      "key": true,
-      "source": "Statistisches Bundesamt (Destatis)",
-      "lang": "de",
-      "url": "https://www.destatis.de/DE/Presse/Wochenvorschau/_inhalt.html"
-    },
-    {
-      "date": "2026-12-15",
-      "time": "08:00",
-      "title": "Großhandelspreise",
-      "period": "November 2026",
-      "hint": "",
-      "region": "DE",
-      "key": false,
-      "source": "Statistisches Bundesamt (Destatis)",
-      "lang": "de",
-      "url": "https://www.destatis.de/DE/Presse/Wochenvorschau/_inhalt.html"
-    },
-    {
-      "date": "2026-12-15",
-      "time": "08:00",
-      "title": "Umsatz im Dienstleistungsbereich",
-      "period": "September 2026",
-      "hint": "",
-      "region": "DE",
-      "key": false,
-      "source": "Statistisches Bundesamt (Destatis)",
-      "lang": "de",
-      "url": "https://www.destatis.de/DE/Presse/Wochenvorschau/_inhalt.html"
-    },
     {
       "date": "2026-12-16",
       "time": "08:00",

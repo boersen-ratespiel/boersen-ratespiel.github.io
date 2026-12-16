@@ -1,6 +1,17 @@
 {
-  "updated": "2026-12-15T16:46:53Z",
+  "updated": "2026-12-16T08:03:07Z",
   "items": [
+    {
+      "headline": "Gender Pay Gap 2026 leicht gesunken: Frauen verdienen 15 % weniger als Männer",
+      "desc": "Frauen haben im Jahr 2026 in Deutschland pro Stunde durchschnittlich 15 % weniger verdient als Männer. Wie das Statistische Bundesamt (Destatis) mitteilt, erhielten Frauen nach der EU-weit …",
+      "source": "Statistisches Bundesamt (Destatis)",
+      "lang": "de",
+      "category": "Wirtschaft",
+      "trend": "down",
+      "impact": 1,
+      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_438_621.html",
+      "published": "2026-12-16T07:00:00Z"
+    },
     {
       "headline": "25 Jahre Euro-Bargeld: Einführung führte nicht zu deutlichen Preissteigerungen",
       "desc": "Vor fast 25 Jahren wurden Euro-Münzen und Euro-Scheine als gemeinsame Währung in zwölf Mitgliedstaaten der Europäischen Union (EU) eingeführt, nachdem der Euro als Buchgeld bereits 1999 …",
@@ -99,28 +110,6 @@
       "impact": 2,
       "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_435_52411.html",
       "published": "2026-12-11T07:00:00Z"
-    },
-    {
-      "headline": "Inflationsrate im November 2026 bei +2,6 %",
-      "desc": "Die Inflationsrate in Deutschland – gemessen als Veränderung des Verbraucherpreisindex (VPI) zum Vorjahresmonat – lag im November 2026 bei +2,6 %. Damit hat sich der Anstieg der …",
-      "source": "Statistisches Bundesamt (Destatis)",
-      "lang": "de",
-      "category": "Preise",
-      "trend": "up",
-      "impact": 3,
-      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_429_611.html",
-      "published": "2026-12-10T07:00:00Z"
-    },
-    {
-      "headline": "Jeder sechste Haushalt nutzt smarte Energiemanagement-Systeme",
-      "desc": "Im Jahr 2025 verfügte gut jeder sechste private Haushalt in Deutschland (17 % oder 6,5 Millionen Haushalte) über smarte Energiemanagement-Systeme wie intelligente Thermostate, Strommesser …",
-      "source": "Statistisches Bundesamt (Destatis)",
-      "lang": "de",
-      "category": "Wirtschaft",
-      "trend": "flat",
-      "impact": 1,
-      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_431_639.html",
-      "published": "2026-12-10T07:00:00Z"
     },
     {
       "headline": "ECB publishes new digital euro progress report",
