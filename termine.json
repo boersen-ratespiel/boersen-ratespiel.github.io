@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T12:40:52Z",
+  "updated": "2026-12-20T23:31:11Z",
   "items": [
     {
       "date": "2026-12-22",
@@ -72,6 +72,30 @@
       "source": "U.S. Bureau of Economic Analysis (BEA)",
       "lang": "en",
       "url": "https://www.bea.gov/news/schedule"
+    },
+    {
+      "date": "2027-01-04",
+      "time": "08:00",
+      "title": "Jährliche Arbeitsmarktstatistik",
+      "period": "Jahr 2026",
+      "hint": "",
+      "region": "DE",
+      "key": false,
+      "source": "Statistisches Bundesamt (Destatis)",
+      "lang": "de",
+      "url": "https://www.destatis.de/DE/Presse/Wochenvorschau/_inhalt.html"
+    },
+    {
+      "date": "2027-01-04",
+      "time": "08:00",
+      "title": "Zum Dry January: Preisniveau alkoholischer und alkoholfreier Getränke sowie Alkoholkonsum in der EU",
+      "period": "Oktober 2026, Jahr 2024",
+      "hint": "",
+      "region": "DE",
+      "key": false,
+      "source": "Statistisches Bundesamt (Destatis)",
+      "lang": "de",
+      "url": "https://www.destatis.de/DE/Presse/Wochenvorschau/_inhalt.html"
     }
   ]
 }
