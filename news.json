@@ -1,6 +1,39 @@
 {
-  "updated": "2026-12-21T15:11:32Z",
+  "updated": "2026-12-22T11:32:48Z",
   "items": [
+    {
+      "headline": "Herbstaussaat zur Ernte 2027: Anbau von Wintergetreide nahezu unverändert",
+      "desc": "Im Herbst 2026 haben die landwirtschaftlichen Betriebe in Deutschland auf 4,9 Millionen Hektar Ackerland Wintergetreide für die kommende Erntesaison 2027 ausgesät. Wie das Statistische …",
+      "source": "Statistisches Bundesamt (Destatis)",
+      "lang": "de",
+      "category": "Wirtschaft",
+      "trend": "flat",
+      "impact": 1,
+      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_454_41241.html",
+      "published": "2026-12-22T07:00:00Z"
+    },
+    {
+      "headline": "Öffentliche Schulden im 3. Quartal 2026 um 1,9 % höher als im Vorquartal",
+      "desc": "Der Öffentliche Gesamthaushalt war beim nicht-öffentlichen Bereich zum Ende des 3. Quartals 2026 mit 2 807,1 Milliarden Euro verschuldet. Wie das Statistische Bundesamt (Destatis) nach …",
+      "source": "Statistisches Bundesamt (Destatis)",
+      "lang": "de",
+      "category": "Wirtschaft",
+      "trend": "up",
+      "impact": 1,
+      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_452_713.html",
+      "published": "2026-12-22T07:00:00Z"
+    },
+    {
+      "headline": "Potenzieller Treibhauseffekt verwendeter fluorierter Treibhausgase sinkt 2025 um 8,4 %",
+      "desc": "Die von der deutschen Wirtschaft im Jahr 2025 eingesetzte Menge an fluorierten Treibhausgasen entsprach 5,7 Millionen Tonnen CO2-Äquivalenten. Damit sank der potenzielle Treibhauseffekt …",
+      "source": "Statistisches Bundesamt (Destatis)",
+      "lang": "de",
+      "category": "Wirtschaft",
+      "trend": "down",
+      "impact": 2,
+      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_453_32421.html",
+      "published": "2026-12-22T07:00:00Z"
+    },
     {
       "headline": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
       "desc": "",
@@ -90,17 +123,6 @@
       "published": "2026-12-18T07:00:00Z"
     },
     {
-      "headline": "Gastgewerbeumsatz im Oktober 2026 real 0,8 % niedriger als im Vormonat",
-      "desc": "Das Gastgewerbe in Deutschland hat im Oktober 2026 nach vorläufigen Ergebnissen des Statistischen Bundesamtes (Destatis) kalender- und saisonbereinigt sowohl real (preisbereinigt) als auch …",
-      "source": "Statistisches Bundesamt (Destatis)",
-      "lang": "de",
-      "category": "Konjunktur",
-      "trend": "down",
-      "impact": 2,
-      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_449_47414.html",
-      "published": "2026-12-18T07:00:00Z"
-    },
-    {
       "headline": "Monetary policy decisions",
       "desc": "",
       "source": "Europäische Zentralbank (EZB)",
@@ -110,17 +132,6 @@
       "impact": 3,
       "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
       "published": "2026-12-17T13:15:00Z"
-    },
-    {
-      "headline": "Besuche von Orchesterkonzerten, Theatern und Museen erneut gestiegen",
-      "desc": "Orchester, Theater und Museen in Deutschland haben in der Spielzeit 2023/2024 beziehungsweise im Jahr 2024 erneut einen Besucheranstieg verzeichnet. Wie das Statistische Bundesamt …",
-      "source": "Statistisches Bundesamt (Destatis)",
-      "lang": "de",
-      "category": "Wirtschaft",
-      "trend": "up",
-      "impact": 1,
-      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_445_216.html",
-      "published": "2026-12-17T09:00:00Z"
     },
     {
       "headline": "ECB selects design for new euro banknotes",
