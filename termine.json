@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T23:31:11Z",
+  "updated": "2026-12-22T03:54:55Z",
   "items": [
     {
       "date": "2026-12-22",
@@ -93,6 +93,30 @@
       "hint": "",
       "region": "DE",
       "key": false,
+      "source": "Statistisches Bundesamt (Destatis)",
+      "lang": "de",
+      "url": "https://www.destatis.de/DE/Presse/Wochenvorschau/_inhalt.html"
+    },
+    {
+      "date": "2027-01-05",
+      "time": "08:00",
+      "title": "Monatliche Arbeitsmarktstatistik (Erwerbstätige, Erwerbslose, Erwerbslosenquote)",
+      "period": "November 2026",
+      "hint": "",
+      "region": "DE",
+      "key": false,
+      "source": "Statistisches Bundesamt (Destatis)",
+      "lang": "de",
+      "url": "https://www.destatis.de/DE/Presse/Wochenvorschau/_inhalt.html"
+    },
+    {
+      "date": "2027-01-05",
+      "time": "08:00",
+      "title": "Verbraucherpreisindex (inklusive Harmonisierter Verbraucherpreisindex), vorläufige Ergebnisse (im Laufe des Tages)",
+      "period": "Dezember 2026",
+      "hint": "",
+      "region": "DE",
+      "key": true,
       "source": "Statistisches Bundesamt (Destatis)",
       "lang": "de",
       "url": "https://www.destatis.de/DE/Presse/Wochenvorschau/_inhalt.html"
