@@ -1,18 +1,6 @@
 {
-  "updated": "2026-12-22T03:54:55Z",
+  "updated": "2026-12-23T00:27:40Z",
   "items": [
-    {
-      "date": "2026-12-22",
-      "time": "08:00",
-      "title": "Schulden des Öffentlichen Gesamthaushalts (vorläufige Ergebnisse)",
-      "period": "3. Quartal 2026",
-      "hint": "",
-      "region": "DE",
-      "key": false,
-      "source": "Statistisches Bundesamt (Destatis)",
-      "lang": "de",
-      "url": "https://www.destatis.de/DE/Presse/Wochenvorschau/_inhalt.html"
-    },
     {
       "date": "2026-12-23",
       "time": "08:00",
