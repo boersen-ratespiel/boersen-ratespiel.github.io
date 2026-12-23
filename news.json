@@ -1,6 +1,39 @@
 {
-  "updated": "2026-12-22T11:32:48Z",
+  "updated": "2026-12-23T07:13:02Z",
   "items": [
+    {
+      "headline": "Auftragseingang im Bauhauptgewerbe im Oktober 2026: +1,1 % zum Vormonat",
+      "desc": "Der reale (preisbereinigte) Auftragseingang im Bauhauptgewerbe ist im Oktober 2026 gegenüber dem September 2026 kalender- und saisonbereinigt um 1,1 % gestiegen. Wie das Statistische …",
+      "source": "Statistisches Bundesamt (Destatis)",
+      "lang": "de",
+      "category": "Konjunktur",
+      "trend": "up",
+      "impact": 2,
+      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_456_441.html",
+      "published": "2026-12-23T07:00:00Z"
+    },
+    {
+      "headline": "Importpreise im November 2026: +11,3 % gegenüber November 2025",
+      "desc": "Die Importpreise lagen im November 2026 um 11,3 % höher als im November 2025. Im Oktober 2026 hatte die Veränderungsrate gegenüber dem Vorjahresmonat bei +12,2 % gelegen, im September 2026 …",
+      "source": "Statistisches Bundesamt (Destatis)",
+      "lang": "de",
+      "category": "Preise",
+      "trend": "up",
+      "impact": 2,
+      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_455_614.html",
+      "published": "2026-12-23T07:00:00Z"
+    },
+    {
+      "headline": "Preise für Wohnimmobilien im 3. Quartal 2026: -0,3 % zum Vorjahresquartal",
+      "desc": "Die Preise für Wohnimmobilien (Häuserpreisindex) in Deutschland sind im 3. Quartal 2026 um durchschnittlich 0,3 % gegenüber dem 3. Quartal 2025 gesunken. Gegenüber dem 2. Quartal 2026 …",
+      "source": "Statistisches Bundesamt (Destatis)",
+      "lang": "de",
+      "category": "Preise",
+      "trend": "down",
+      "impact": 1,
+      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_457_61262.html",
+      "published": "2026-12-23T07:00:00Z"
+    },
     {
       "headline": "Herbstaussaat zur Ernte 2027: Anbau von Wintergetreide nahezu unverändert",
       "desc": "Im Herbst 2026 haben die landwirtschaftlichen Betriebe in Deutschland auf 4,9 Millionen Hektar Ackerland Wintergetreide für die kommende Erntesaison 2027 ausgesät. Wie das Statistische …",
@@ -87,39 +120,6 @@
       "trend": "up",
       "impact": 2,
       "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_447_61241.html",
-      "published": "2026-12-18T07:00:00Z"
-    },
-    {
-      "headline": "Erzeugerpreise für Dienstleistungen im 3. Quartal 2026: +3,9 % zum Vorjahresquartal",
-      "desc": "Die Erzeugerpreise für Dienstleistungen in Deutschland lagen im 3. Quartal 2026 um 3,9 % höher als im 3. Quartal 2025. Wie das Statistische Bundesamt (Destatis) mitteilt, stiegen die Preise …",
-      "source": "Statistisches Bundesamt (Destatis)",
-      "lang": "de",
-      "category": "Preise",
-      "trend": "up",
-      "impact": 2,
-      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_448_61311.html",
-      "published": "2026-12-18T07:00:00Z"
-    },
-    {
-      "headline": "Baugenehmigungen für Wohnungen im Oktober 2026: +13,5 % zum Vorjahresmonat",
-      "desc": "Im Oktober 2026 wurde in Deutschland der Bau von 22 500 Wohnungen genehmigt. Wie das Statistische Bundesamt (Destatis) mitteilt, waren das 13,5 % oder 2 700 Baugenehmigungen mehr als im …",
-      "source": "Statistisches Bundesamt (Destatis)",
-      "lang": "de",
-      "category": "Konjunktur",
-      "trend": "up",
-      "impact": 1,
-      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_450_3111.html",
-      "published": "2026-12-18T07:00:00Z"
-    },
-    {
-      "headline": "Außenhandel mit Kanada steigt von Januar bis Oktober 2026 um 12,6 % zum Vorjahreszeitraum",
-      "desc": "Die Europäische Union (EU) und Kanada wollen mit der Ende Oktober 2026 vereinbarten Gründung einer \"Allianz für die Zukunft\" ihre Wirtschaftsbeziehungen weiter stärken. Wie das Statistische …",
-      "source": "Statistisches Bundesamt (Destatis)",
-      "lang": "de",
-      "category": "Konjunktur",
-      "trend": "up",
-      "impact": 2,
-      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_446_51.html",
       "published": "2026-12-18T07:00:00Z"
     },
     {
