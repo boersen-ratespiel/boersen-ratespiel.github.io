@@ -1,66 +1,6 @@
 {
-  "updated": "2026-12-23T00:27:40Z",
+  "updated": "2026-12-24T01:26:22Z",
   "items": [
-    {
-      "date": "2026-12-23",
-      "time": "08:00",
-      "title": "Außenhandelspreise",
-      "period": "November 2026",
-      "hint": "",
-      "region": "DE",
-      "key": false,
-      "source": "Statistisches Bundesamt (Destatis)",
-      "lang": "de",
-      "url": "https://www.destatis.de/DE/Presse/Wochenvorschau/_inhalt.html"
-    },
-    {
-      "date": "2026-12-23",
-      "time": "08:00",
-      "title": "Bauhauptgewerbe (Auftragseingang und Umsatz)",
-      "period": "Oktober 2026",
-      "hint": "",
-      "region": "DE",
-      "key": false,
-      "source": "Statistisches Bundesamt (Destatis)",
-      "lang": "de",
-      "url": "https://www.destatis.de/DE/Presse/Wochenvorschau/_inhalt.html"
-    },
-    {
-      "date": "2026-12-23",
-      "time": "08:00",
-      "title": "Preise für Wohnimmobilien (Häuserpreisindex)",
-      "period": "3. Quartal 2026",
-      "hint": "",
-      "region": "DE",
-      "key": false,
-      "source": "Statistisches Bundesamt (Destatis)",
-      "lang": "de",
-      "url": "https://www.destatis.de/DE/Presse/Wochenvorschau/_inhalt.html"
-    },
-    {
-      "date": "2026-12-23",
-      "time": "14:30",
-      "title": "GDP (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income, 3rd Quarter 2026",
-      "period": "",
-      "hint": "US-Wirtschaftsleistung (BIP)",
-      "region": "US",
-      "key": true,
-      "source": "U.S. Bureau of Economic Analysis (BEA)",
-      "lang": "en",
-      "url": "https://www.bea.gov/news/schedule"
-    },
-    {
-      "date": "2026-12-23",
-      "time": "14:30",
-      "title": "Personal Income and Outlays, November 2026",
-      "period": "",
-      "hint": "Einkommen und Konsum in den USA, inkl. PCE-Inflation (wichtigstes Inflationsmaß der Fed)",
-      "region": "US",
-      "key": true,
-      "source": "U.S. Bureau of Economic Analysis (BEA)",
-      "lang": "en",
-      "url": "https://www.bea.gov/news/schedule"
-    },
     {
       "date": "2027-01-04",
       "time": "08:00",
@@ -108,6 +48,30 @@
       "source": "Statistisches Bundesamt (Destatis)",
       "lang": "de",
       "url": "https://www.destatis.de/DE/Presse/Wochenvorschau/_inhalt.html"
+    },
+    {
+      "date": "2027-01-07",
+      "time": "08:00",
+      "title": "Umsatz im Einzelhandel",
+      "period": "November 2026",
+      "hint": "",
+      "region": "DE",
+      "key": false,
+      "source": "Statistisches Bundesamt (Destatis)",
+      "lang": "de",
+      "url": "https://www.destatis.de/DE/Presse/Wochenvorschau/_inhalt.html"
+    },
+    {
+      "date": "2027-01-07",
+      "time": "14:30",
+      "title": "U.S. International Trade in Goods and Services, November 2026",
+      "period": "",
+      "hint": "Außenhandel der USA",
+      "region": "US",
+      "key": false,
+      "source": "U.S. Bureau of Economic Analysis (BEA)",
+      "lang": "en",
+      "url": "https://www.bea.gov/news/schedule"
     }
   ]
 }
