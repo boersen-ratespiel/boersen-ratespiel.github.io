@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T01:26:22Z",
+  "updated": "2026-12-25T02:33:05Z",
   "items": [
     {
       "date": "2027-01-04",
@@ -72,6 +72,42 @@
       "source": "U.S. Bureau of Economic Analysis (BEA)",
       "lang": "en",
       "url": "https://www.bea.gov/news/schedule"
+    },
+    {
+      "date": "2027-01-08",
+      "time": "08:00",
+      "title": "Außenhandel",
+      "period": "November 2026",
+      "hint": "",
+      "region": "DE",
+      "key": false,
+      "source": "Statistisches Bundesamt (Destatis)",
+      "lang": "de",
+      "url": "https://www.destatis.de/DE/Presse/Wochenvorschau/_inhalt.html"
+    },
+    {
+      "date": "2027-01-08",
+      "time": "08:00",
+      "title": "Baupreise für Wohngebäude",
+      "period": "November 2026",
+      "hint": "",
+      "region": "DE",
+      "key": false,
+      "source": "Statistisches Bundesamt (Destatis)",
+      "lang": "de",
+      "url": "https://www.destatis.de/DE/Presse/Wochenvorschau/_inhalt.html"
+    },
+    {
+      "date": "2027-01-08",
+      "time": "08:00",
+      "title": "Verarbeitendes Gewerbe (Auftragseingang und Umsatz)",
+      "period": "November 2026",
+      "hint": "",
+      "region": "DE",
+      "key": false,
+      "source": "Statistisches Bundesamt (Destatis)",
+      "lang": "de",
+      "url": "https://www.destatis.de/DE/Presse/Wochenvorschau/_inhalt.html"
     }
   ]
 }
