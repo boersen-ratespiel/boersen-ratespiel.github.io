@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T07:13:02Z",
+  "updated": "2026-12-29T17:58:01Z",
   "items": [
     {
       "headline": "Auftragseingang im Bauhauptgewerbe im Oktober 2026: +1,1 % zum Vormonat",
@@ -132,28 +132,6 @@
       "impact": 3,
       "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
       "published": "2026-12-17T13:15:00Z"
-    },
-    {
-      "headline": "ECB selects design for new euro banknotes",
-      "desc": "",
-      "source": "Europäische Zentralbank (EZB)",
-      "lang": "en",
-      "category": "Geldpolitik",
-      "trend": "flat",
-      "impact": 1,
-      "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html",
-      "published": "2026-12-14T16:40:00Z"
-    },
-    {
-      "headline": "ECB adopts opinions on appointment of its future President and two Executive Board members",
-      "desc": "",
-      "source": "Europäische Zentralbank (EZB)",
-      "lang": "en",
-      "category": "Geldpolitik",
-      "trend": "flat",
-      "impact": 1,
-      "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html",
-      "published": "2026-12-14T15:00:00Z"
     }
   ]
 }
