@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T17:58:01Z",
+  "updated": "2027-01-01T16:43:13Z",
   "items": [
     {
       "headline": "Auftragseingang im Bauhauptgewerbe im Oktober 2026: +1,1 % zum Vormonat",
@@ -121,17 +121,6 @@
       "impact": 2,
       "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_447_61241.html",
       "published": "2026-12-18T07:00:00Z"
-    },
-    {
-      "headline": "Monetary policy decisions",
-      "desc": "",
-      "source": "Europäische Zentralbank (EZB)",
-      "lang": "en",
-      "category": "Geldpolitik",
-      "trend": "flat",
-      "impact": 3,
-      "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
-      "published": "2026-12-17T13:15:00Z"
     }
   ]
 }
