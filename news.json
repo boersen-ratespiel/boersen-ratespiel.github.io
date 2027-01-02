@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T16:43:13Z",
+  "updated": "2027-01-02T11:27:05Z",
   "items": [
     {
       "headline": "Auftragseingang im Bauhauptgewerbe im Oktober 2026: +1,1 % zum Vormonat",
@@ -99,28 +99,6 @@
       "impact": 1,
       "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_451_412.html",
       "published": "2026-12-21T07:00:00Z"
-    },
-    {
-      "headline": "ECB wage tracker at 2.7% in 2027",
-      "desc": "",
-      "source": "Europäische Zentralbank (EZB)",
-      "lang": "en",
-      "category": "Geldpolitik",
-      "trend": "flat",
-      "impact": 2,
-      "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html",
-      "published": "2026-12-18T09:00:00Z"
-    },
-    {
-      "headline": "Erzeugerpreise im November 2026: +8,5 % gegenüber November 2025",
-      "desc": "Die Erzeugerpreise gewerblicher Produkte waren im November 2026 um 8,5 % höher als im November 2025. Das war der stärkste Anstieg gegenüber dem Vorjahresmonat seit Februar 2023 (+13,9 %). …",
-      "source": "Statistisches Bundesamt (Destatis)",
-      "lang": "de",
-      "category": "Preise",
-      "trend": "up",
-      "impact": 2,
-      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_447_61241.html",
-      "published": "2026-12-18T07:00:00Z"
     }
   ]
 }
